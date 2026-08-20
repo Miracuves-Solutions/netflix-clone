@@ -3,9 +3,9 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxflix.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/netflix-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/netflix-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/netflix-clone/#included)
 
-**MXFlix** is a production-ready, white-label Netflix clone: a complete OTT video streaming platform with subscriptions, rentals & pay-per-view, a producer revenue-sharing panel, and a full admin dashboard — delivered with **100% source code ownership** in **6 working days**.
+**mxflix** is a production-ready, white-label Netflix clone: a complete OTT video streaming platform with subscriptions, rentals & pay-per-view, a producer revenue-sharing panel, and a full admin dashboard — delivered with **100% source code ownership** in **6 working days**.
 
 > 🎬 **See it running before you talk to anyone.** Live user app, web OTT, producer panel, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/netflix-clone#demo). No sales call required.
 
@@ -80,10 +80,10 @@ Custom OTT development runs $80k–$500k and 6–12 months. A proven white-label
 ## 📚 Resources
 
 - 📖 [Netflix Clone — Full Solution Page](https://miracuves.com/netflix-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Netflix-Style OTT Platform Cost in 2026?](https://miracuves.com/netflix-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Netflix Clone Script in 2026: Features, Pricing & OTT Launch Guide](https://miracuves.com/netflix-clone/blog/) features, pricing & launch guide
-- 🧠 [Stop Trying to Be Netflix: Why Hyper-Niche SVOD Wins](https://miracuves.com/netflix-clone/blog/) lessons from category-leader SVODs
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/netflix-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Netflix-Style OTT Platform Cost in 2026?](https://miracuves.com/netflix-clone#features) pricing breakdown & what's included
+- 📝 [Best Netflix Clone Script in 2026: Features, Pricing & OTT Launch Guide](https://miracuves.com/netflix-clone#features) features, pricing & launch guide
+- 🧠 [Stop Trying to Be Netflix: Why Hyper-Niche SVOD Wins](https://miracuves.com/netflix-clone#features) lessons from category-leader SVODs
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/netflix-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
@@ -106,7 +106,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Netflix Clone
-{MX_NAME}         MXFlix
+{MX_NAME}         mxflix
 {CATEGORY}        OTT & Video Streaming Platform
 {DEMO_WEB}        mxflix.mimeld.com
 {PRICE}           $3,699
